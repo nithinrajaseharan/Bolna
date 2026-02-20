@@ -1,0 +1,25 @@
+{
+  "providers": {
+    "OpenAI": {
+      "url": "https://status.openai.com",
+      "enabled": true,
+      "poll_interval": 30
+    },
+    "Anthropic": {
+      "url": "https://status.anthropic.com",
+      "enabled": false,
+      "poll_interval": 30
+    },
+    "GitHub": {
+      "url": "https://www.githubstatus.com",
+      "enabled": false,
+      "poll_interval": 30
+    }
+  },
+  "settings": {
+    "default_poll_interval": 30,
+    "timeout": 10,
+    "log_to_file": false,
+    "log_file": "status_monitor.log"
+  }
+}
